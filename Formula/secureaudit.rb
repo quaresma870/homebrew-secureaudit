@@ -3,8 +3,8 @@ class Secureaudit < Formula
 
   desc "Multi-plugin security audit tool — secrets, CVEs, SAST, IaC misconfig"
   homepage "https://github.com/quaresma870/secureaudit"
-  url "https://files.pythonhosted.org/packages/source/s/secureaudit/secureaudit-1.0.8.tar.gz"
-  # PLACEHOLDER — replace with the real sha256 after the v1.0.8 tag triggers
+  url "https://files.pythonhosted.org/packages/source/s/secureaudit/secureaudit-1.0.9.tar.gz"
+  # PLACEHOLDER — replace with the real sha256 after the v1.0.9 tag triggers
   # .github/workflows/publish.yml and the sdist lands on PyPI. sdist hashes
   # are not byte-reproducible across build environments (tar timestamps),
   # so this must be the hash of the *actually published* artifact, not a
